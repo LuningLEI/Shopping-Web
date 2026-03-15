@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+
+# Config
+config.py
+
+# Virtual environment
+venv/
+.venv/ 
+
+my-react-app/node_modules/
+.idea/
+
+# Local dumps
+db_dump/
+
+# Exclude local dumps typo variant
+dp_dump/
+
+# Exclude spreadsheets
+invent2025_formatted.xlsx
+invent2026_formatted.xlsx
